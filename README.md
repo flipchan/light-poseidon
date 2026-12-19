@@ -6,7 +6,6 @@ Python bindings for [light-poseidon](https://github.com/Lightprotocol/light-pose
 ## Install from pypi:
 ```bash
 pip3 install light-poseidon
-
 ```
 
 ## Compatibility
