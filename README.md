@@ -17,6 +17,7 @@ This package is made to be compatible with [Kusama Shield's PoseidonPolkaVM](htt
 pip install light-poseidon
 ```
 
+
 ## Usage
 
 ```python
