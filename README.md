@@ -12,8 +12,7 @@ pip3 install light-poseidon
 
 This package is made to be compatible with [Kusama Shield's PoseidonPolkaVM](https://codeberg.org/KusamaShield/PoseidonPolkaVM).
 
-## Installation
-
+## Installation    
 ```bash
 pip install light-poseidon
 ```
