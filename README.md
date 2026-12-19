@@ -41,9 +41,13 @@ hasher.hash_bytes_be([a, b])  # big-endian
 hasher.hash_bytes_le([a, b])  # little-endian
 ```
 
-## Supported arities
-
+## Supported arities     
 1-12 inputs are supported.
+
+
+
+
+
 
 ## Development
 
