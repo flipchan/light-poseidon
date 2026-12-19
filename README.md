@@ -6,18 +6,17 @@ Python bindings for [light-poseidon](https://github.com/Lightprotocol/light-pose
 ## Install from pypi:
 ```bash
 pip3 install light-poseidon
-
 ```
 
 ## Compatibility
 
 This package is made to be compatible with [Kusama Shield's PoseidonPolkaVM](https://codeberg.org/KusamaShield/PoseidonPolkaVM).
 
-## Installation
-
+## Installation    
 ```bash
 pip install light-poseidon
 ```
+
 
 ## Usage
 
@@ -42,9 +41,13 @@ hasher.hash_bytes_be([a, b])  # big-endian
 hasher.hash_bytes_le([a, b])  # little-endian
 ```
 
-## Supported arities
-
+## Supported arities     
 1-12 inputs are supported.
+
+
+
+
+
 
 ## Development
 
